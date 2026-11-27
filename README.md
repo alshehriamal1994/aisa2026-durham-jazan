@@ -85,7 +85,7 @@ The scripts were written on one machine and some still expect local paths, such 
 
 ## Data use
 
-The adapters were trained on the provided training split plus negatives derived from it, and nothing else. The development split was used to choose members and report scores, and the blind test was read as input only. Details are in `docs/RESOURCE_DISCLOSURE.md`.
+The adapters were trained on the provided training split, negatives derived from it, and 68 hand-written no-tool utterances. The development split was used to choose members and report scores, and the blind test was read as input only. Details are in `docs/RESOURCE_DISCLOSURE.md`.
 
 ## Citation
 
