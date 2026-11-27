@@ -2,6 +2,12 @@
 
 Code for our entry to the AISA-ArabicFC shared task on Arabic function calling, held at ArabicNLP 2026. The task gives a request in Arabic along with about four candidate tools, and asks for the right tool and a filled argument dictionary, or for `none` where no tool applies.
 
+**Paper:** *Durham-Jazan at AISA-ArabicFC: A Field-Wise QLoRA Ensemble and the Sensitivity of
+Exact-Match Scoring.* Amal Saad Alshehri, Nelly Bencomo, Housam Babiker, and Amir Atapour-Abarghouei.
+In *Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks*,
+pages 1552 to 1563, Budapest, Hungary, 2026.
+https://aclanthology.org/2026.arabicnlp-sharedtasks.200/
+
 Our system is a majority vote taken separately on each argument, over six QLoRA adapters trained on two open 7B models, ALLaM-7B-Instruct and Qwen2.5-7B-Instruct. All training and inference ran on one 16 GB consumer card. The entry finished 9th of 17 in Track A, 8th of 17 in Track B, and 11th of 21 in the Track C dialect diagnostic.
 
 One property of the data is worth knowing before you read the code. The reference tool is the first of the four candidates on all 11,000 training and development rows that call a tool, so a system that always answers the first candidate scores the same FnAcc as our six models. 
@@ -118,4 +124,38 @@ against v1.4 gold with the v1.3 normaliser unless stated otherwise.
 
 ## Citation
 
-The system description paper, *Durham-Jazan at AISA-ArabicFC: A Field-Wise QLoRA Ensemble and the Sensitivity of Exact-Match Scoring*, is under review for ArabicNLP 2026. See `CITATION.cff`. We will add the full reference once that is settled.
+```bibtex
+@inproceedings{alshehri-etal-2026-durham-jazan,
+    title = "{D}urham-Jazan at {AISA}-{A}rabic{FC}: A Field-Wise {QL}o{RA} Ensemble and the Sensitivity of Exact-Match Scoring",
+    author = "Alshehri, Amal Saad  and
+      Bencomo, Nelly  and
+      Babiker, Housam  and
+      Atapour-Abarghouei, Amir",
+    editor = "Abdul-Mageed, Muhammad  and
+      Elsayed, Tamer  and
+      Bouamor, Houda  and
+      El-Beltagy, Samhaa  and
+      Al-Khalifa, Hend  and
+      Abdelali, Ahmed  and
+      Elmadany, AbdelRahim  and
+      El Mekki, Abdellah  and
+      Darwish, Kareem  and
+      Alkhereyf, Sakhar  and
+      Luqman, Hamzah  and
+      Khalifa, Salam  and
+      Magdy, Samar  and
+      Alyafeai, Zaid  and
+      Hamed, Injy  and
+      Zaghouani, Wajdi  and
+      Zitouni, Imed",
+    booktitle = "Proceedings of The Fourth {A}rabic Natural Language Processing Conference: Shared Tasks",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.arabicnlp-sharedtasks.200/",
+    doi = "10.18653/2026.arabicnlp-sharedtasks.200",
+    pages = "1552--1563",
+    ISBN = "979-8-89176-497-2"
+}
+```
