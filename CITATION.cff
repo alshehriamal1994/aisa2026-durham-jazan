@@ -24,5 +24,16 @@ preferred-citation:
       given-names: Housam
     - family-names: Atapour-Abarghouei
       given-names: Amir
-  collection-title: "Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2026)"
+  collection-title: "Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks"
+  publisher:
+    name: "Association for Computational Linguistics"
+  conference:
+    name: "ArabicNLP 2026"
+    city: "Budapest"
+    country: "HU"
+  start: 1552
+  end: 1563
   year: 2026
+  month: 10
+  doi: "10.18653/2026.arabicnlp-sharedtasks.200"
+  url: "https://aclanthology.org/2026.arabicnlp-sharedtasks.200/"
